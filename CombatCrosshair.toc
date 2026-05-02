@@ -1,0 +1,8 @@
+## Interface: 120001, 120005, 120007
+## Title: CombatCrosshair
+## Notes: Lightweight combat crosshair overlay.
+## Author: lckrdg 
+## Version: 0.1.0
+## SavedVariables: CombatCrosshairDB
+
+CombatCrosshair.lua
